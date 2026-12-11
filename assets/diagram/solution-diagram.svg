@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Pretendard,'Noto Sans KR','Malgun Gothic',sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">한빛에이전트 솔루션 축약 다이어그램 — centricAI × centricERP</title>
+  <desc id="d">사내 데이터 기반(온프레미스) AI 에이전트 플랫폼 구성. 네이비+오렌지. centricERP × centricAI 솔루션 구성도 근거.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1D1E37"/><stop offset="1" stop-color="#353968"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 배경 -->
+  <rect x="0" y="0" width="1200" height="800" rx="24" fill="url(#bg)"/>
+
+  <!-- eyebrow -->
+  <rect x="64" y="44" width="118" height="30" rx="15" fill="#F37321" fill-opacity="0.16" stroke="#F37321" stroke-opacity="0.35"/>
+  <text x="123" y="64" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="2" fill="#FBB584">PLATFORM</text>
+
+  <!-- 제목 -->
+  <text x="64" y="128" font-size="40" font-weight="800" fill="#ffffff">centricAI <tspan fill="#FBB584">×</tspan> centricERP</text>
+  <text x="64" y="178" font-size="34" font-weight="800" fill="#ffffff">사내 데이터 기반으로, <tspan fill="#FBB584">안전하게 실행</tspan>하는 AI</text>
+  <text x="64" y="214" font-size="17" fill="#cfd3e6">고객 업무를 centric 플랫폼 위에 올려, 사내(온프레미스)에서 안전하게 동작하는 맞춤 AI 에이전트를 빠르게 만들어 드립니다.</text>
+
+  <!-- FLOW -->
+  <text x="64" y="262" font-size="12" font-weight="700" letter-spacing="1.5" fill="#cfd3e6">AI × ERP 연동 흐름</text>
+
+  <!-- step 1 -->
+  <rect x="64" y="278" width="184" height="94" rx="14" fill="#23264a" stroke="#3a3f66"/>
+  <text x="156" y="312" text-anchor="middle" font-size="22">💬</text>
+  <text x="156" y="340" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">자연어 질문</text>
+  <text x="156" y="360" text-anchor="middle" font-size="11" fill="#cfd3e6">사용자 요청</text>
+  <text x="267" y="333" text-anchor="middle" font-size="24" font-weight="700" fill="#F89B6C">→</text>
+
+  <!-- step 2 (hot) -->
+  <rect x="286" y="278" width="184" height="94" rx="14" fill="#23264a" stroke="#F37321" stroke-width="1.5"/>
+  <text x="378" y="312" text-anchor="middle" font-size="22">🧠</text>
+  <text x="378" y="340" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">centricAI</text>
+  <text x="378" y="360" text-anchor="middle" font-size="11" fill="#cfd3e6">Private LLM</text>
+  <text x="489" y="333" text-anchor="middle" font-size="24" font-weight="700" fill="#F89B6C">→</text>
+
+  <!-- step 3 -->
+  <rect x="508" y="278" width="184" height="94" rx="14" fill="#23264a" stroke="#3a3f66"/>
+  <text x="600" y="312" text-anchor="middle" font-size="22">🔍</text>
+  <text x="600" y="340" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">RAG · 에이전트</text>
+  <text x="600" y="360" text-anchor="middle" font-size="11" fill="#cfd3e6">추론 · 도구 실행</text>
+  <text x="711" y="333" text-anchor="middle" font-size="24" font-weight="700" fill="#F89B6C">→</text>
+
+  <!-- step 4 -->
+  <rect x="730" y="278" width="184" height="94" rx="14" fill="#23264a" stroke="#3a3f66"/>
+  <text x="822" y="312" text-anchor="middle" font-size="22">📊</text>
+  <text x="822" y="340" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">centricERP 데이터</text>
+  <text x="822" y="360" text-anchor="middle" font-size="11" fill="#cfd3e6">업무 데이터</text>
+  <text x="933" y="333" text-anchor="middle" font-size="24" font-weight="700" fill="#F89B6C">→</text>
+
+  <!-- step 5 (hot) -->
+  <rect x="952" y="278" width="184" height="94" rx="14" fill="#23264a" stroke="#F37321" stroke-width="1.5"/>
+  <text x="1044" y="312" text-anchor="middle" font-size="22">✅</text>
+  <text x="1044" y="340" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">인용 기반 답변·실행</text>
+  <text x="1044" y="360" text-anchor="middle" font-size="11" fill="#cfd3e6">근거와 함께</text>
+
+  <!-- LAYER CARDS -->
+  <!-- card 1 -->
+  <rect x="64" y="404" width="341" height="248" rx="16" fill="#23264a" stroke="#3a3f66"/>
+  <rect x="88" y="428" width="86" height="26" rx="13" fill="#F37321" fill-opacity="0.14"/>
+  <text x="131" y="446" text-anchor="middle" font-size="11" font-weight="700" fill="#FBB584">AI 플랫폼</text>
+  <text x="88" y="492" font-size="20" font-weight="800" fill="#ffffff">centricAI</text>
+  <circle cx="92" cy="524" r="3" fill="#F37321"/><text x="104" y="529" font-size="14" fill="#cfd3e6">문서 AI (RAG) · 요약 · 추출</text>
+  <circle cx="92" cy="552" r="3" fill="#F37321"/><text x="104" y="557" font-size="14" fill="#cfd3e6">채팅 · 에이전트 · 도구/스킬</text>
+  <circle cx="92" cy="580" r="3" fill="#F37321"/><text x="104" y="585" font-size="14" fill="#cfd3e6">지식베이스 · 인용 기반 답변</text>
+  <circle cx="92" cy="608" r="3" fill="#F37321"/><text x="104" y="613" font-size="14" fill="#cfd3e6">Private LLM · Mail · Drive</text>
+
+  <!-- card 2 -->
+  <rect x="429" y="404" width="341" height="248" rx="16" fill="#23264a" stroke="#3a3f66"/>
+  <rect x="453" y="428" width="96" height="26" rx="13" fill="#F37321" fill-opacity="0.14"/>
+  <text x="501" y="446" text-anchor="middle" font-size="11" font-weight="700" fill="#FBB584">업무 데이터</text>
+  <text x="453" y="492" font-size="20" font-weight="800" fill="#ffffff">centricERP</text>
+  <circle cx="457" cy="524" r="3" fill="#F37321"/><text x="469" y="529" font-size="14" fill="#cfd3e6"><tspan font-weight="800" fill="#FBB584">16</tspan> 개 업무 영역</text>
+  <circle cx="457" cy="552" r="3" fill="#F37321"/><text x="469" y="557" font-size="14" fill="#cfd3e6"><tspan font-weight="800" fill="#FBB584">634</tspan> 개 메뉴</text>
+  <circle cx="457" cy="580" r="3" fill="#F37321"/><text x="469" y="585" font-size="14" fill="#cfd3e6">단일 DB · 회계·인사·생산·영업</text>
+  <text x="453" y="622" font-size="11" fill="#9aa0c4">※ 수치는 centric 제품 기준</text>
+
+  <!-- card 3 -->
+  <rect x="794" y="404" width="341" height="248" rx="16" fill="#23264a" stroke="#3a3f66"/>
+  <rect x="818" y="428" width="104" height="26" rx="13" fill="#F37321" fill-opacity="0.14"/>
+  <text x="870" y="446" text-anchor="middle" font-size="11" font-weight="700" fill="#FBB584">인프라 · 보안</text>
+  <text x="818" y="492" font-size="20" font-weight="800" fill="#ffffff">온프레미스</text>
+  <circle cx="822" cy="524" r="3" fill="#F37321"/><text x="834" y="529" font-size="14" fill="#cfd3e6">모델·데이터 모두 사내 서버</text>
+  <circle cx="822" cy="552" r="3" fill="#F37321"/><text x="834" y="557" font-size="14" fill="#cfd3e6">외부 학습에 사내 데이터 미사용</text>
+  <circle cx="822" cy="580" r="3" fill="#F37321"/><text x="834" y="585" font-size="14" fill="#cfd3e6">웹 접근 · 자동 업데이트</text>
+
+  <!-- SELLING CHIPS -->
+  <g font-size="13" font-weight="600" fill="#ffffff">
+    <rect x="64" y="686" width="256" height="46" rx="23" fill="#ffffff" fill-opacity="0.04" stroke="#3a3f66"/>
+    <circle cx="90" cy="709" r="10" fill="#F37321"/><text x="90" y="713" text-anchor="middle" font-size="10" font-weight="900" fill="#fff">✓</text>
+    <text x="108" y="714">폐쇄망 · 보안</text>
+
+    <rect x="334" y="686" width="256" height="46" rx="23" fill="#ffffff" fill-opacity="0.04" stroke="#3a3f66"/>
+    <circle cx="360" cy="709" r="10" fill="#F37321"/><text x="360" y="713" text-anchor="middle" font-size="10" font-weight="900" fill="#fff">✓</text>
+    <text x="378" y="714">실제 업무 실행</text>
+
+    <rect x="604" y="686" width="256" height="46" rx="23" fill="#ffffff" fill-opacity="0.04" stroke="#3a3f66"/>
+    <circle cx="630" cy="709" r="10" fill="#F37321"/><text x="630" y="713" text-anchor="middle" font-size="10" font-weight="900" fill="#fff">✓</text>
+    <text x="648" y="714">ERP 데이터 연동</text>
+
+    <rect x="874" y="686" width="262" height="46" rx="23" fill="#ffffff" fill-opacity="0.04" stroke="#3a3f66"/>
+    <circle cx="900" cy="709" r="10" fill="#F37321"/><text x="900" y="713" text-anchor="middle" font-size="10" font-weight="900" fill="#fff">✓</text>
+    <text x="918" y="714">PoC로 빠른 구축</text>
+  </g>
+
+  <!-- caption -->
+  <text x="64" y="766" font-size="11" fill="#6b7194">한빛에이전트 · 색상 네이비 #1D1E37 / 오렌지 #F37321 · 근거: centricERP × centricAI 솔루션 구성도</text>
+</svg>
