@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="64" height="64" role="img" aria-label="한빛에이전트">
+  <title>한빛에이전트 favicon</title>
+  <defs>
+    <linearGradient id="hbmark" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#eaf0ff"/>
+      <stop offset=".5" stop-color="#cdd8ff"/>
+      <stop offset="1" stop-color="#9db0ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="200" height="200" rx="46" fill="#263053"/>
+  <g>
+    <circle cx="102" cy="94" r="48" fill="url(#hbmark)"/>
+    <path d="M102 94 H54 V142 H102 Z" fill="url(#hbmark)"/>
+  </g>
+</svg>

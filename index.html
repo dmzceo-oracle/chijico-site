@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한빛에이전트 | 온프레미스 AI 에이전트 · 비서온·가드온·돌보미</title>
+
+<!-- ===== SEO / GEO / AEO ===== -->
+<meta name="description" content="한빛에이전트는 데이터를 외부로 내보내지 않는 온프레미스 AI 에이전트입니다. 경영비서 '비서온', 스스로 대응하는 보안 '가드온', 복지 돌봄 '돌보미' 3종으로 묻고 답하고 스스로 실행합니다. 데모·PoC·견적 상담 안내.">
+<meta name="keywords" content="온프레미스 AI, AI 에이전트, 비서온, 가드온, 돌보미, AI 경영비서, AI 보안, AI 복지 돌봄, 온프레미스 LLM, 보안주권, 한빛에이전트, 디엠지그룹">
+<meta name="author" content="주식회사 디엠지그룹">
+<meta name="publisher" content="주식회사 디엠지그룹">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#263053">
+<link rel="canonical" href="https://www.chijico.kr/">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logo/favicon.svg">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="한빛에이전트">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="한빛에이전트 | 온프레미스 AI 에이전트">
+<meta property="og:description" content="데이터는 내부에, 실행은 에이전트가. 묻고 답하고 스스로 실행하는 온프레미스 AI 에이전트 — 비서온·가드온·돌보미.">
+<meta property="og:url" content="https://www.chijico.kr/">
+<meta property="og:image" content="https://www.chijico.kr/assets/og/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="한빛에이전트 — 온프레미스 AI 에이전트 비서온·가드온·돌보미">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="한빛에이전트 | 온프레미스 AI 에이전트">
+<meta name="twitter:description" content="데이터는 내부에, 실행은 에이전트가. 비서온·가드온·돌보미 온프레미스 AI 에이전트.">
+<meta name="twitter:image" content="https://www.chijico.kr/assets/og/og-cover.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<!-- ===== Structured data (Organization / WebSite / Service / FAQ) ===== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.chijico.kr/#org",
+      "name": "주식회사 디엠지그룹",
+      "alternateName": "한빛에이전트",
+      "url": "https://www.chijico.kr/",
+      "logo": "https://www.chijico.kr/assets/logo/favicon.svg",
+      "image": "https://www.chijico.kr/assets/og/og-cover.png",
+      "description": "데이터를 외부로 내보내지 않는 온프레미스 AI 에이전트 비서온·가드온·돌보미를 제공하는 기업.",
+      "email": "info@chijico.kr",
+      "telephone": "+82-2-780-3705",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "국회대로72길 6, 아크로폴리스 811호",
+        "addressLocality": "영등포구",
+        "addressRegion": "서울특별시",
+        "addressCountry": "KR"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "telephone": "+82-2-780-3705",
+        "email": "info@chijico.kr",
+        "areaServed": "KR",
+        "availableLanguage": ["ko"]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.chijico.kr/#website",
+      "url": "https://www.chijico.kr/",
+      "name": "한빛에이전트",
+      "inLanguage": "ko",
+      "publisher": { "@id": "https://www.chijico.kr/#org" }
+    },
+    {
+      "@type": "Service",
+      "name": "비서온 (BiseoOn)",
+      "serviceType": "온프레미스 AI 경영비서",
+      "provider": { "@id": "https://www.chijico.kr/#org" },
+      "areaServed": "KR",
+      "url": "https://www.chijico.kr/#biseo",
+      "description": "경영 현황·KPI·ERP를 질문하면 근거와 함께 답하고, 임계값을 벗어난 이상 징후는 아침 브리핑으로 먼저 알려 주는 온프레미스 AI 경영비서."
+    },
+    {
+      "@type": "Service",
+      "name": "가드온 (GuardOn)",
+      "serviceType": "온프레미스 AI 보안",
+      "provider": { "@id": "https://www.chijico.kr/#org" },
+      "areaServed": "KR",
+      "url": "https://www.chijico.kr/#guard",
+      "description": "위협을 탐지해 알리는 데 그치지 않고 에이전트가 스스로 대응·처리하며, 데이터를 외부로 내보내지 않는 온프레미스 보안주권을 지키는 AI 보안."
+    },
+    {
+      "@type": "Service",
+      "name": "돌보미 (Dolbomi)",
+      "serviceType": "온프레미스 AI 복지 돌봄",
+      "provider": { "@id": "https://www.chijico.kr/#org" },
+      "areaServed": "KR",
+      "url": "https://www.chijico.kr/#dolbom",
+      "description": "복지 담당관이 관내 어르신의 일·주·월 돌봄 루틴(식사·병원·자녀 안부 전화 등)을 빠짐없이 챙기도록 돕고, 민감 정보는 기관 안에 보관하는 AI 복지 서비스."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.chijico.kr/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "온프레미스 AI 에이전트란 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "모델과 데이터를 외부 클라우드가 아니라 기업·기관 내부(온프레미스)에 두고 운영하는 AI입니다. 민감 정보가 외부로 나가지 않아 보안주권을 지키면서, 에이전트가 질문에 답하고 정해진 작업을 스스로 실행합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "비서온·가드온·돌보미는 각각 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "비서온은 경영 현황·KPI·ERP를 묻고 답하는 AI 경영비서, 가드온은 위협을 탐지하고 스스로 대응하는 AI 보안, 돌보미는 복지 담당관이 어르신의 일·주·월 돌봄 루틴을 관리하도록 돕는 AI 복지 서비스입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "도입 절차와 기간은 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "요건 정리 → 설치·연동 → 구성 → 시범 운영(PoC) → 전사 확대의 5단계로 진행합니다. 범위와 환경에 따라 기간이 달라지며, 상담 시 일정과 견적을 함께 안내해 드립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "데이터 보안은 어떻게 보장하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "데이터는 내부에 보관하는 온프레미스 방식이며, 외부로 나가는 정보는 마스킹합니다. 고객의 내부 데이터를 외부 AI 학습에 사용하지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "상담·데모는 어떻게 신청하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "상단·하단의 '문의하기' 또는 '도입 상담하기' 버튼(구글 폼)으로 신청하시면 데모·PoC·견적을 안내해 드립니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --navy:#263053; --navy-95:rgba(38,48,83,.95); --navy-soft:#36406b; --navy-dark:#1c2342;
+  --peri:#cdd8ff; --peri-deep:#9db0ff; --ink:#263053;
+  --gray:#8a90a6; --gray-2:#626262; --line:#e6e8f0; --bg-soft:#f5f6fb; --white:#fff;
+  /* product accents */
+  --c-biseo:#6c7bff; --c-guard:#1fa8a0; --c-dolbom:#b06ad6;
+  --radius-btn:30px 30px 30px 5px; --maxw:1180px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:var(--ink);background:#fff;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.inner{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 30px;border-radius:var(--radius-btn);font-weight:700;font-size:15px;transition:.25s;cursor:pointer;border:0}
+.btn-primary{background:var(--peri);color:var(--navy)}
+.btn-primary:hover{background:var(--peri-deep)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+.btn-ghost:hover{background:#fff;color:var(--navy)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<style>
+.header{position:fixed;top:0;left:0;right:0;z-index:100;background:var(--navy-95);backdrop-filter:blur(6px);height:64px;display:flex;align-items:center}
+.header .inner{display:flex;align-items:center;justify-content:space-between;width:100%}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:20px;letter-spacing:-.5px}
+.logo .mark{width:30px;height:30px;border-radius:50% 50% 50% 8px;background:linear-gradient(135deg,var(--peri),#fff);display:inline-block}
+.logo small{font-weight:500;font-size:11px;letter-spacing:2px;color:var(--peri);margin-left:2px}
+.gnb{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+.gnb>li>a,.gnb>li>span{display:block;padding:0 18px;line-height:64px;color:#eef0f7;font-weight:600;font-size:16px;cursor:pointer;transition:.2s}
+.gnb>li:hover>a,.gnb>li:hover>span{color:var(--peri)}
+.gnb>li{position:relative}
+.sub{position:absolute;top:64px;left:50%;transform:translateX(-50%) translateY(10px);background:#fff;border-radius:0 0 14px 14px;box-shadow:0 20px 40px rgba(38,48,83,.14);padding:16px 10px;min-width:250px;opacity:0;visibility:hidden;transition:.22s}
+.gnb>li:hover .sub{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.sub a{display:block;padding:9px 18px;border-radius:8px;font-size:14px;color:#3a4160}
+.sub a b{display:block;color:var(--navy);font-weight:700}
+.sub a span{color:var(--gray);font-size:12px}
+.sub a:hover{background:var(--bg-soft)}
+.nav-right{display:flex;align-items:center;gap:18px}
+.nav-cta{display:inline-flex;align-items:center;padding:9px 20px;border-radius:var(--radius-btn);background:var(--peri);color:var(--navy);font-weight:700;font-size:14px;transition:.2s}
+.nav-cta:hover{background:var(--peri-deep)}
+.burger{display:none;background:none;border:0;color:#fff;font-size:22px;cursor:pointer;line-height:1}
+/* mobile menu */
+.mobnav{display:none;position:fixed;top:64px;left:0;right:0;z-index:99;background:var(--navy-95);backdrop-filter:blur(6px);flex-direction:column;padding:8px 24px 20px;border-top:1px solid rgba(255,255,255,.08)}
+.mobnav.open{display:flex}
+.mobnav a{color:#eef0f7;font-weight:600;padding:14px 4px;border-bottom:1px solid rgba(255,255,255,.07)}
+.mobnav a:last-child{border:0}
+.mobnav .m-cta{color:var(--navy);background:var(--peri);border-radius:var(--radius-btn);text-align:center;margin-top:14px;padding:13px;border:0}
+@media(max-width:920px){.gnb,.nav-cta{display:none}.burger{display:block}}
+@media(min-width:921px){.mobnav{display:none!important}}
+</style>
+<header class="header">
+  <div class="inner">
+    <a href="#top" class="logo"><span class="mark"></span>한빛에이전트<small>HANBIT AGENT</small></a>
+    <nav>
+      <ul class="gnb">
+        <li><span>제품</span>
+          <div class="sub">
+            <a href="#biseo"><b>비서온 · 慧</b><span>물으면 경영을 읽어 주는 AI 비서</span></a>
+            <a href="#guard"><b>가드온 · 守</b><span>스스로 대응하는 AI 보안</span></a>
+            <a href="#dolbom"><b>돌보미 · 伴</b><span>돌봄 현장을 잇는 AI 복지</span></a>
+          </div>
+        </li>
+        <li><a href="#why">온프레미스</a></li>
+        <li><a href="#value">핵심가치</a></li>
+        <li><a href="#process">도입절차</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <a class="nav-cta" href="https://forms.gle/fqwyunwk7aRg7sBb9" target="_blank" rel="noopener">문의하기</a>
+      <button class="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobnav">☰</button>
+    </div>
+  </div>
+</header>
+<nav class="mobnav" id="mobnav">
+  <a href="#products">제품</a>
+  <a href="#why">온프레미스</a>
+  <a href="#value">핵심가치</a>
+  <a href="#process">도입절차</a>
+  <a href="#faq">FAQ</a>
+  <a class="m-cta" href="https://forms.gle/fqwyunwk7aRg7sBb9" target="_blank" rel="noopener">문의하기</a>
+</nav>
+
+<!-- ===== Hero slider (one slide per product) ===== -->
+<style>
+.hero{position:relative;height:100vh;min-height:640px;overflow:hidden;background:var(--navy)}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .9s ease;display:flex;align-items:center;pointer-events:none}
+.slide.active{opacity:1;pointer-events:auto}
+.slide .bg{position:absolute;inset:0}
+.s-biseo{background:radial-gradient(1200px 720px at 72% 30%,#3a4890 0,var(--navy) 60%)}
+.s-guard{background:radial-gradient(1200px 720px at 25% 68%,#15706b 0,var(--navy) 62%)}
+.s-dolbom{background:radial-gradient(1200px 720px at 62% 38%,#6b3c8e 0,var(--navy) 62%)}
+.blob{position:absolute;right:-4%;top:50%;transform:translateY(-50%);width:52vw;max-width:760px;opacity:.13}
+.blob svg{width:100%;height:auto}
+.hero-text{position:relative;z-index:2;color:#fff;max-width:var(--maxw);margin:0 auto;padding:0 24px;width:100%}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--peri);font-weight:800;letter-spacing:1px;font-size:14px;margin-bottom:16px}
+.eyebrow .pdot{width:9px;height:9px;border-radius:50% 50% 50% 2px;background:var(--peri)}
+.s-guard .eyebrow,.s-guard .keyword .link{color:#8fe6df}.s-guard .eyebrow .pdot{background:#8fe6df}
+.s-dolbom .eyebrow,.s-dolbom .keyword .link{color:#e3bcf5}.s-dolbom .eyebrow .pdot{background:#e3bcf5}
+.hero h2{font-size:clamp(28px,4.4vw,56px);line-height:1.22;font-weight:800;margin:0 0 26px;letter-spacing:-1px;max-width:780px}
+.hero h2 .thin{font-weight:300;opacity:.9}
+.keyword{position:relative;display:inline-flex;flex-direction:column;gap:14px;padding:24px 34px;margin:4px 0 28px}
+.keyword strong{font-size:clamp(20px,2.4vw,32px);font-weight:800}
+.keyword .link{color:var(--peri);font-weight:700;font-size:15px;display:inline-flex;align-items:center;gap:7px}
+.keyword .link::after{content:"→";transition:.2s}
+.keyword .link:hover::after{transform:translateX(5px)}
+.keyword i{position:absolute;background:currentColor;color:var(--peri)}
+.s-guard .keyword i{color:#8fe6df}.s-dolbom .keyword i{color:#e3bcf5}
+.keyword .lt{top:0;left:0;height:2px;width:0;animation:lh 2.4s ease .2s infinite}
+.keyword .lb{bottom:0;right:0;height:2px;width:0;animation:lh 2.4s ease 1.3s infinite}
+.keyword .ll{bottom:0;left:0;width:2px;height:0;animation:lv 2.4s ease 1.3s infinite}
+.keyword .lr{top:0;right:0;width:2px;height:0;animation:lv 2.4s ease .2s infinite}
+@keyframes lh{0%{width:0}40%,100%{width:100%}}
+@keyframes lv{0%{height:0}40%,100%{height:100%}}
+.hero p.lead{font-size:clamp(15px,1.5vw,19px);opacity:.82;max-width:660px;line-height:1.7}
+.dots{position:absolute;bottom:38px;left:50%;transform:translateX(-50%);z-index:3;display:flex;gap:12px}
+.dots button{width:36px;height:4px;border-radius:4px;border:0;background:rgba(255,255,255,.35);cursor:pointer;transition:.25s}
+.dots button.on{background:#fff;width:52px}
+.scroll-hint{position:absolute;bottom:34px;right:34px;z-index:3;color:rgba(255,255,255,.6);font-size:12px;writing-mode:vertical-rl;letter-spacing:2px}
+</style>
+<section class="hero" id="top">
+  <div class="slide active s-biseo">
+    <div class="bg"></div>
+    <div class="blob"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M100 0H0V100H100V0ZM10.85 17.66C19.33 12.34 88.87 25.61 94.55 30.5C100.23 35.39 107.93 70.24 78.07 71.7C68.65 72.16 59.79 73.57 51.6 74.88C33.82 77.72 19.19 80.06 8.89 71C-6.14 57.76 2.37 22.99 10.85 17.66Z" fill="#fff"/></svg></div>
+    <div class="hero-text">
+      <span class="eyebrow"><span class="pdot"></span>비서온 · AI 경영비서</span>
+      <h2>묻기만 하면,<br>경영을 <span class="thin">읽어 주는</span> AI 비서</h2>
+      <div class="keyword"><i class="lt"></i><i class="lb"></i><i class="ll"></i><i class="lr"></i>
+        <strong>BiseoOn Insight</strong>
+        <a class="link" href="#biseo">제품 보러가기</a>
+      </div>
+      <p class="lead">경영 현황·KPI·ERP를 질문하면 근거와 함께 답하고, 이상 징후는 먼저 알려 줍니다.<br>모든 데이터는 회사 안에서만 다룹니다.</p>
+    </div>
+  </div>
+  <div class="slide s-guard">
+    <div class="bg"></div>
+    <div class="blob"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M0 100H100V0H0V100ZM59.46 65.33C54.35 65.94 25.75 62.08 27.86 52.83C29.14 47.22 32.48 41.95 34.92 38.68C36.6 36.41 39.18 34.97 42 34.77C54.52 33.87 63.73 37.8 68.29 40.36C70.45 41.58 71.87 43.78 72.11 46.25C73.6 61.39 64.74 64.7 59.46 65.33Z" fill="#fff"/></svg></div>
+    <div class="hero-text">
+      <span class="eyebrow"><span class="pdot"></span>가드온 · AI 보안</span>
+      <h2>탐지에서 멈추지 않고<br>스스로 <span class="thin">대응하는</span> 보안</h2>
+      <div class="keyword"><i class="lt"></i><i class="lb"></i><i class="ll"></i><i class="lr"></i>
+        <strong>GuardOn Sentinel</strong>
+        <a class="link" href="#guard">제품 보러가기</a>
+      </div>
+      <p class="lead">위협은 24시간, 인력은 한정되어 있습니다. 반복 점검·대응은 에이전트가 대신하고<br>민감 데이터는 외부로 내보내지 않는 온프레미스 보안주권을 지킵니다.</p>
+    </div>
+  </div>
+  <div class="slide s-dolbom">
+    <div class="bg"></div>
+    <div class="blob"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M100 0H0V100H100V0ZM69.23 34.25C65.06 31.41 29.84 36.81 26.9 39.16C23.95 41.52 21.09 58.31 36.08 59.6C41.18 60.03 45.74 61.08 49.85 62.03C57.82 63.87 64.08 65.31 69.23 61.1C77.03 54.73 73.39 37.08 69.23 34.25Z" fill="#fff"/></svg></div>
+    <div class="hero-text">
+      <span class="eyebrow"><span class="pdot"></span>돌보미 · AI 복지</span>
+      <h2>사람의 손길을 잇는<br>돌봄 현장의 <span class="thin">AI</span></h2>
+      <div class="keyword"><i class="lt"></i><i class="lb"></i><i class="ll"></i><i class="lr"></i>
+        <strong>Dolbomi Care</strong>
+        <a class="link" href="#dolbom">제품 보러가기</a>
+      </div>
+      <p class="lead">식사·병원·자녀 안부 전화까지, 어르신마다 다른 일·주·월 돌봄 루틴을<br>복지 담당관이 빠짐없이 챙기도록 돕습니다. 민감 정보는 기관 안에 안전하게 둡니다.</p>
+    </div>
+  </div>
+  <div class="dots" id="dots"></div>
+  <div class="scroll-hint">SCROLL</div>
+</section>
+
+<!-- ===== Intro line / 3 products overview ===== -->
+<style>
+.sec{padding:110px 0}
+.sec-soft{background:var(--bg-soft)}
+.sec-head{text-align:center;margin-bottom:58px}
+.sec-head .tag{color:var(--c-biseo);font-weight:800;letter-spacing:1px;font-size:14px}
+.sec-head h3{font-size:clamp(26px,3.2vw,42px);font-weight:800;letter-spacing:-1px;margin:14px 0 12px;line-height:1.3}
+.sec-head p{color:var(--gray-2);margin:0;font-size:17px}
+.overview{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.pcard{position:relative;border:1px solid var(--line);border-radius:18px 18px 18px 44px;padding:34px 30px 30px;background:#fff;transition:.25s;overflow:hidden}
+.pcard::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--pc)}
+.pcard:hover{transform:translateY(-6px);box-shadow:0 26px 48px rgba(38,48,83,.13);border-color:transparent}
+.pcard .pico{width:56px;height:56px;border-radius:50% 50% 50% 10px;background:var(--pc);display:flex;align-items:center;justify-content:center;font-size:25px;color:#fff;margin-bottom:18px}
+.pcard .pkr{font-size:13px;font-weight:700;color:var(--pc);letter-spacing:1px}
+.pcard h4{margin:4px 0 6px;font-size:24px;font-weight:800;letter-spacing:-.5px}
+.pcard .psub{color:var(--gray-2);font-size:14px;margin-bottom:16px;min-height:44px}
+.pcard .plink{font-weight:700;font-size:14px;color:var(--pc);display:inline-flex;gap:6px;align-items:center}
+.pcard .plink::after{content:"→";transition:.2s}.pcard:hover .plink::after{transform:translateX(5px)}
+@media(max-width:860px){.overview{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="products">
+  <div class="inner">
+    <div class="sec-head">
+      <span class="tag">PRODUCTS</span>
+      <h3>한빛에이전트의 온프레미스 AI 3종</h3>
+      <p>사람과 기술을 잇는, 스스로 일하는 AI — 데이터는 내부에, 실행은 에이전트가.</p>
+    </div>
+    <div class="overview">
+      <a class="pcard" href="#biseo" style="--pc:var(--c-biseo)">
+        <div class="pico">慧</div>
+        <div class="pkr">BISEO ON · AI 경영비서</div>
+        <h4>비서온</h4>
+        <div class="psub">경영 현황·KPI·ERP를 묻고 답하는, 근거 있는 AI 비서</div>
+        <span class="plink">자세히 보기</span>
+      </a>
+      <a class="pcard" href="#guard" style="--pc:var(--c-guard)">
+        <div class="pico">守</div>
+        <div class="pkr">GUARD ON · AI 보안</div>
+        <h4>가드온</h4>
+        <div class="psub">탐지를 넘어 스스로 대응하는 자율 실행 보안 에이전트</div>
+        <span class="plink">자세히 보기</span>
+      </a>
+      <a class="pcard" href="#dolbom" style="--pc:var(--c-dolbom)">
+        <div class="pico">伴</div>
+        <div class="pkr">DOLBOMI · AI 복지</div>
+        <h4>돌보미</h4>
+        <div class="psub">복지 담당관이 관내 어르신의 일·주·월 돌봄 루틴을 관리하는 AI</div>
+        <span class="plink">자세히 보기</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Why on-premise ===== -->
+<style>
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.why .wc{text-align:center;padding:10px}
+.why .wn{font-size:13px;font-weight:800;color:var(--peri-deep);letter-spacing:1px}
+.why .wh{font-size:21px;font-weight:800;margin:10px 0 10px;letter-spacing:-.5px}
+.why .wp{color:#c6cce0;font-size:15px;margin:0}
+.why-band{background:var(--navy);color:#fff}
+.why-band .sec-head h3{color:#fff}
+.why-band .one{text-align:center;margin-top:50px;font-size:clamp(18px,2.2vw,26px);font-weight:800}
+.why-band .one b{color:var(--peri)}
+@media(max-width:860px){.why{grid-template-columns:1fr;gap:34px}}
+</style>
+<section class="sec why-band" id="why">
+  <div class="inner">
+    <div class="sec-head"><span class="tag" style="color:var(--peri)">WHY ON-PREMISE</span><h3>왜 지금, 온프레미스 AI인가</h3></div>
+    <div class="why">
+      <div class="wc"><div class="wn">01</div><div class="wh">보안 운영의 공백</div><p class="wp">위협은 24시간이지만, 대응할 인력과 시간은 한정되어 있습니다.</p></div>
+      <div class="wc"><div class="wn">02</div><div class="wh">쌓이는 반복 업무</div><p class="wp">반복 점검·보고·입력에 손이 묶여 핵심 판단이 뒤로 밀립니다.</p></div>
+      <div class="wc"><div class="wn">03</div><div class="wh">외부에 두기 어려운 데이터</div><p class="wp">민감 정보를 외부 클라우드에 올리기 어려운 현장이 많습니다.</p></div>
+    </div>
+    <p class="one">보안은 지키고, 반복 업무는 <b>AI 에이전트가 대신</b>합니다.</p>
+  </div>
+</section>
+
+<!-- ===== Product detail: 비서온 ===== -->
+<style>
+.pd{padding:110px 0}
+.pd .inner{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.pd.rev .inner{direction:rtl}.pd.rev .inner>*{direction:ltr}
+.pd .badge{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:14px;letter-spacing:1px;color:var(--pc)}
+.pd .badge .b{width:34px;height:34px;border-radius:50% 50% 50% 8px;background:var(--pc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px}
+.pd h3{font-size:clamp(26px,3vw,38px);font-weight:800;letter-spacing:-1px;line-height:1.3;margin:16px 0 14px}
+.pd .desc{color:var(--gray-2);font-size:16px;margin:0 0 24px}
+.pd .feats{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin:0 0 26px;padding:0;list-style:none}
+.pd .feats li{position:relative;padding-left:24px;font-size:15px;font-weight:600;color:#36406b}
+.pd .feats li::before{content:"";position:absolute;left:0;top:8px;width:11px;height:11px;border-radius:50% 50% 50% 2px;background:var(--pc)}
+.pd .note{font-size:12.5px;color:var(--gray)}
+.rtags{display:flex;flex-direction:column;gap:8px;margin:0 0 26px}
+.rt{font-size:13px;color:#4a5270;background:var(--bg-soft);border:1px solid var(--line);border-radius:10px;padding:9px 14px;line-height:1.5}
+.rt em{display:inline-block;font-style:normal;font-weight:800;color:var(--c-dolbom);margin-right:8px;min-width:30px}
+.pd.sec-soft .rt{background:#fff}
+.pv{position:relative;height:380px;border-radius:26px 26px 26px 64px;overflow:hidden;background:linear-gradient(135deg,var(--navy),var(--navy-soft));display:flex;align-items:center;justify-content:center;color:#fff}
+.pv .glow{position:absolute;width:260px;height:260px;border-radius:50%;background:var(--pc);filter:blur(80px);opacity:.5}
+/* mock chat / dashboard inside preview */
+.mock{position:relative;z-index:2;width:78%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:18px;backdrop-filter:blur(4px)}
+.mock .q{font-size:13px;color:var(--peri);font-weight:700;margin-bottom:10px}
+.mock .a{font-size:13px;line-height:1.6;color:#eef1f8;opacity:.92}
+.mock .kpi{display:flex;gap:10px;margin-top:14px}
+.mock .kpi div{flex:1;background:rgba(255,255,255,.1);border-radius:10px;padding:10px;text-align:center}
+.mock .kpi b{display:block;font-size:20px;color:#fff}
+.mock .kpi span{font-size:10px;color:#c6cce0}
+.mock.sec-mock .row{display:flex;align-items:center;gap:10px;font-size:12.5px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08);color:#e8ebf5}
+.mock.sec-mock .row:last-child{border:0}
+.mock.sec-mock .st{margin-left:auto;font-weight:800}
+.dot{width:9px;height:9px;border-radius:50%}
+@media(max-width:860px){.pd .inner{grid-template-columns:1fr;gap:34px}.pd.rev .inner{direction:ltr}.pv{height:320px}}
+</style>
+<section class="pd" id="biseo" style="--pc:var(--c-biseo)">
+  <div class="inner">
+    <div>
+      <span class="badge"><span class="b">慧</span>비서온 · BISEO ON</span>
+      <h3>경영을 묻고, 근거로 답받다</h3>
+      <p class="desc">전통적인 BI에 AI를 더했습니다. "요즘 회사 상태 어때?"처럼 물으면 현황·KPI·외부 요인·ERP·업무 진행을 근거와 함께 답하고, 임계값을 벗어난 이상 징후는 아침 브리핑으로 먼저 알려 줍니다.</p>
+      <ul class="feats">
+        <li>경영 질의응답</li><li>KPI 자동 판정</li>
+        <li>ERP 집계 분석</li><li>선제 아침 브리핑</li>
+        <li>개인정보 마스킹</li><li>온프레미스 설치</li>
+      </ul>
+      <a class="btn btn-primary" href="https://forms.gle/fqwyunwk7aRg7sBb9" target="_blank" rel="noopener" style="background:var(--c-biseo);color:#fff">도입 상담하기 →</a>
+    </div>
+    <div class="pv">
+      <div class="glow"></div>
+      <div class="mock">
+        <div class="q">Q. 이번 달 관리 지표, 잘 관리되고 있나? <span style="opacity:.6;font-weight:600">(예시)</span></div>
+        <div class="a">가동률과 SLA 준수율은 목표 범위 안입니다. 다만 수주 성공률이 임계값을 밑돌아 근거 자료와 함께 먼저 알려 드립니다.</div>
+        <div class="kpi">
+          <div><b>92%</b><span>인력 가동률</span></div>
+          <div><b>98.1%</b><span>SLA 준수</span></div>
+          <div><b>↓</b><span>수주 성공률</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Product detail: 가드온 ===== -->
+<section class="pd rev sec-soft" id="guard" style="--pc:var(--c-guard)">
+  <div class="inner">
+    <div>
+      <span class="badge"><span class="b">守</span>가드온 · GUARD ON</span>
+      <h3>탐지에서 그치지 않고, 스스로 실행</h3>
+      <p class="desc">같은 'AI 보안'이라도 다릅니다. 위협을 탐지해 알리는 데 그치지 않고 에이전트가 스스로 대응·처리합니다. 데이터는 외부로 내보내지 않고 내부에 두는 온프레미스 보안주권, 그리고 현장을 아는 지역 밀착 지원을 제공합니다.</p>
+      <ul class="feats">
+        <li>위협 탐지</li><li>자동 대응</li>
+        <li>로그·감사 기록</li><li>접근 제어</li>
+        <li>운영 대시보드</li><li>온프레미스 보안주권</li>
+      </ul>
+      <a class="btn btn-primary" href="https://forms.gle/fqwyunwk7aRg7sBb9" target="_blank" rel="noopener" style="background:var(--c-guard);color:#fff">도입 상담하기 →</a>
+    </div>
+    <div class="pv">
+      <div class="glow"></div>
+      <div class="mock sec-mock">
+        <div class="q" style="color:#8fe6df">실시간 대응 현황 <span style="opacity:.6;font-weight:600">(예시)</span></div>
+        <div class="row"><span class="dot" style="background:#ff7a7a"></span>비정상 로그인 시도 탐지<span class="st" style="color:#8fe6df">자동 차단</span></div>
+        <div class="row"><span class="dot" style="background:#ffd27a"></span>의심 포트 스캔<span class="st" style="color:#8fe6df">격리</span></div>
+        <div class="row"><span class="dot" style="background:#7affa8"></span>정책 위반 파일 반출<span class="st" style="color:#8fe6df">차단·기록</span></div>
+        <div class="row"><span class="dot" style="background:#7affa8"></span>일일 감사 리포트<span class="st" style="color:#8fe6df">생성 완료</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Product detail: 돌보미 ===== -->
+<section class="pd" id="dolbom" style="--pc:var(--c-dolbom)">
+  <div class="inner">
+    <div>
+      <span class="badge"><span class="b">伴</span>돌보미 · DOLBOMI</span>
+      <h3>관내 어르신의 돌봄, 빠짐없이 챙기다</h3>
+      <p class="desc">복지 담당관이 관내 복지대상 어르신들의 케어 프로그램을 관리하는 서비스입니다. 식사·농사·노인일자리·병원·자녀 안부 전화·반려동물까지, 어르신마다 다른 <b>일·주·월 돌봄 루틴</b>을 에이전트가 함께 점검하고 빠진 항목을 먼저 알려 줍니다. 대상자의 민감한 개인정보는 기관 안에 안전하게 보관합니다.</p>
+      <ul class="feats">
+        <li>일일 루틴 체크</li><li>주별 루틴 체크</li>
+        <li>월별 루틴 체크</li><li>대상자별 케어플랜</li>
+        <li>누락 항목 선제 알림</li><li>민감정보 내부보관</li>
+      </ul>
+      <div class="rtags">
+        <span class="rt"><em>일일</em> 식사 · 농사 · 노인일자리 · 병원 · 자녀 전화 · 반려동물</span>
+        <span class="rt"><em>주별</em> 병원 · 교회/모임 · 자녀 안부 전화</span>
+        <span class="rt"><em>월별</em> 병원 · 전화 · 노인일자리 · 농사</span>
+      </div>
+      <a class="btn btn-primary" href="https://forms.gle/fqwyunwk7aRg7sBb9" target="_blank" rel="noopener" style="background:var(--c-dolbom);color:#fff">도입 상담하기 →</a>
+    </div>
+    <div class="pv">
+      <div class="glow"></div>
+      <div class="mock sec-mock">
+        <div class="q" style="color:#e3bcf5">오늘의 돌봄 루틴 · 김OO 어르신 <span style="opacity:.6;font-weight:600">(예시)</span></div>
+        <div class="row"><span class="dot" style="background:#7affa8"></span>식사 확인<span class="st" style="color:#8affb2">완료</span></div>
+        <div class="row"><span class="dot" style="background:#7affa8"></span>노인일자리 출근<span class="st" style="color:#8affb2">완료</span></div>
+        <div class="row"><span class="dot" style="background:#ffd27a"></span>병원 진료<span class="st" style="color:#ffd27a">오후 2시</span></div>
+        <div class="row"><span class="dot" style="background:#ff8f8f"></span>자녀 안부 전화<span class="st" style="color:#ff9f9f">미완</span></div>
+        <div class="row"><span class="dot" style="background:#7affa8"></span>반려견 돌봄<span class="st" style="color:#8affb2">완료</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Core values ===== -->
+<style>
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.vc{background:#fff;border:1px solid var(--line);border-radius:16px 16px 16px 34px;padding:30px 26px;transition:.25s}
+.vc:hover{transform:translateY(-5px);box-shadow:0 22px 40px rgba(38,48,83,.1);border-color:transparent}
+.vc .vi{width:48px;height:48px;border-radius:50% 50% 50% 9px;background:var(--peri);color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:21px;font-weight:800;margin-bottom:16px}
+.vc h4{margin:0 0 8px;font-size:19px;font-weight:800;letter-spacing:-.5px}
+.vc p{margin:0;color:var(--gray-2);font-size:14px}
+@media(max-width:860px){.values{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.values{grid-template-columns:1fr}}
+</style>
+<section class="sec sec-soft" id="value">
+  <div class="inner">
+    <div class="sec-head"><span class="tag">CORE VALUES</span><h3>세 줄로 줄이면 무엇이 남는가</h3><p>신뢰 · 실행 · 연결, 그리고 보안주권.</p></div>
+    <div class="values">
+      <div class="vc"><div class="vi">信</div><h4>신뢰</h4><p>결과와 한계를 분명히 설명하는 운영. 근거 없는 수치는 만들지 않습니다.</p></div>
+      <div class="vc"><div class="vi">行</div><h4>실행</h4><p>탐지·분석에서 그치지 않고, 에이전트가 스스로 대응하고 처리합니다.</p></div>
+      <div class="vc"><div class="vi">連</div><h4>연결</h4><p>지역 현장과 기존 시스템(ERP·ITSM·CRM)을 자연스럽게 잇습니다.</p></div>
+      <div class="vc"><div class="vi">主</div><h4>보안주권</h4><p>온프레미스로 데이터를 내부에 보관하고, 외부 전송은 마스킹합니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Process ===== -->
+<style>
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:st}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px 20px;text-align:center}
+.step .no{width:40px;height:40px;margin:0 auto 14px;border-radius:50% 50% 50% 8px;background:var(--navy);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.step h4{margin:0 0 6px;font-size:16px;font-weight:800}
+.step p{margin:0;color:var(--gray-2);font-size:13px}
+.step:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--peri-deep);font-weight:800;z-index:2}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}.step::after{display:none}}
+</style>
+<section class="sec" id="process">
+  <div class="inner">
+    <div class="sec-head"><span class="tag">PROCESS</span><h3>이렇게 도입합니다</h3><p>요건 정리부터 전사 확대까지, 단계별로 함께합니다.</p></div>
+    <div class="steps">
+      <div class="step"><div class="no">01</div><h4>요건 정리</h4><p>보안·분석 범위와 대상을 정의</p></div>
+      <div class="step"><div class="no">02</div><h4>설치·연동</h4><p>온프레미스 환경·계정 구성</p></div>
+      <div class="step"><div class="no">03</div><h4>구성</h4><p>정책·데이터·권한 설정</p></div>
+      <div class="step"><div class="no">04</div><h4>시범 운영</h4><p>범위를 정해 PoC 검증</p></div>
+      <div class="step"><div class="no">05</div><h4>전사 확대</h4><p>검증 기준에 따라 확대</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ (AEO) ===== -->
+<style>
+.faq{display:flex;flex-direction:column;gap:12px}
+.fq{background:#fff;border:1px solid var(--line);border-radius:14px 14px 14px 26px;overflow:hidden;transition:.2s}
+.fq[open]{box-shadow:0 16px 34px rgba(38,48,83,.08);border-color:transparent}
+.fq summary{list-style:none;cursor:pointer;padding:20px 24px;font-weight:700;font-size:16px;color:var(--navy);display:flex;align-items:center;justify-content:space-between;gap:14px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";font-size:24px;line-height:1;color:var(--peri-deep);font-weight:400;transition:transform .2s}
+.fq[open] summary::after{transform:rotate(45deg)}
+.fq .fa{padding:0 24px 22px;color:var(--gray-2);font-size:15px;line-height:1.75}
+</style>
+<section class="sec sec-soft" id="faq">
+  <div class="inner" style="max-width:880px">
+    <div class="sec-head"><span class="tag">FAQ</span><h3>자주 묻는 질문</h3><p>도입 전 가장 많이 받는 질문을 모았습니다.</p></div>
+    <div class="faq">
+      <details class="fq"><summary>온프레미스 AI 에이전트란 무엇인가요?</summary><div class="fa">모델과 데이터를 외부 클라우드가 아니라 기업·기관 내부(온프레미스)에 두고 운영하는 AI입니다. 민감 정보가 외부로 나가지 않아 보안주권을 지키면서, 에이전트가 질문에 답하고 정해진 작업을 스스로 실행합니다.</div></details>
+      <details class="fq"><summary>비서온·가드온·돌보미는 각각 무엇인가요?</summary><div class="fa">비서온은 경영 현황·KPI·ERP를 묻고 답하는 AI 경영비서, 가드온은 위협을 탐지하고 스스로 대응하는 AI 보안, 돌보미는 복지 담당관이 어르신의 일·주·월 돌봄 루틴을 관리하도록 돕는 AI 복지 서비스입니다.</div></details>
+      <details class="fq"><summary>도입 절차와 기간은 어떻게 되나요?</summary><div class="fa">요건 정리 → 설치·연동 → 구성 → 시범 운영(PoC) → 전사 확대의 5단계로 진행합니다. 범위와 환경에 따라 기간이 달라지며, 상담 시 일정과 견적을 함께 안내해 드립니다.</div></details>
+      <details class="fq"><summary>데이터 보안은 어떻게 보장하나요?</summary><div class="fa">데이터는 내부에 보관하는 온프레미스 방식이며, 외부로 나가는 정보는 마스킹합니다. 고객의 내부 데이터를 외부 AI 학습에 사용하지 않습니다.</div></details>
+      <details class="fq"><summary>상담·데모는 어떻게 신청하나요?</summary><div class="fa">상단·하단의 '문의하기' 또는 '도입 상담하기' 버튼(구글 폼)으로 신청하시면 데모·PoC·견적을 안내해 드립니다.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA + Footer ===== -->
+<style>
+.cta{background:var(--navy);color:#fff;text-align:center;padding:92px 24px}
+.cta h3{font-size:clamp(26px,3.2vw,40px);font-weight:800;letter-spacing:-1px;margin:0 0 16px}
+.cta p{opacity:.8;margin:0 0 30px}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn-soon{background:rgba(255,255,255,.07);color:#c6cce0;border:1.5px solid rgba(255,255,255,.22);cursor:not-allowed;opacity:.85}
+.btn-soon em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.5px;background:rgba(205,216,255,.18);color:var(--peri);padding:2px 8px;border-radius:20px;margin-left:2px}
+.footer{background:var(--navy-dark);color:#aeb4cc;padding:54px 0 40px;font-size:14px}
+.footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:30px}
+.footer .flogo{color:#fff;font-weight:800;font-size:18px;margin-bottom:14px}
+.footer .addr p{margin:4px 0}
+.footer .company{margin-top:16px;color:#8a90c0;line-height:1.9;font-size:13px}
+.footer .company b{color:#fff;font-weight:700}
+.footer .flinks{display:flex;gap:18px;color:#c9cee2;font-weight:600}
+.footer .flinks a:hover{color:#fff}
+.footer .copy{margin-top:26px;color:#6c739a;font-size:12.5px;width:100%}
+</style>
+<section class="cta" id="contact">
+  <h3>사람과 기술을 잇는, 스스로 일하는 AI</h3>
+  <p>우리 현장에 맞는 온프레미스 AI 에이전트가 궁금하신가요? 데모·PoC·견적을 안내해 드립니다.</p>
+  <div class="cta-actions">
+    <a class="btn btn-primary" href="https://forms.gle/fqwyunwk7aRg7sBb9" target="_blank" rel="noopener">도입 문의하기</a>
+    <!-- 소개서 PDF 준비 시: <span> 를 <a class="btn btn-ghost" href="assets/docs/한빛에이전트_제품소개서.pdf" download> 로 교체 -->
+    <span class="btn btn-soon" role="button" aria-disabled="true" tabindex="-1" title="준비 중입니다">제품소개서 다운로드 <em>준비중</em></span>
+    <span class="btn btn-soon" role="button" aria-disabled="true" tabindex="-1" title="준비 중입니다">회사소개서 다운로드 <em>준비중</em></span>
+    <a class="btn btn-ghost" href="https://forms.gle/fqwyunwk7aRg7sBb9" target="_blank" rel="noopener">데모 신청</a>
+  </div>
+</section>
+<footer class="footer">
+  <div class="inner">
+    <div class="addr">
+      <div class="flogo">한빛에이전트 <span style="color:var(--peri);font-size:12px;letter-spacing:2px">HANBIT AGENT</span></div>
+      <p>비서온 · 가드온 · 돌보미 — 온프레미스 AI 에이전트</p>
+      <p>전남·광주 지역 현장을 아는 밀착 지원</p>
+      <div class="company">
+        <b>주식회사 디엠지그룹</b> (서비스명 한빛에이전트) · 사업자등록번호 596-81-02172 · 대표이사 박수강<br>
+        서울특별시 영등포구 국회대로72길 6, 아크로폴리스 811호 · TEL 02-780-3705 · info@chijico.kr<br>
+        개인정보 보호책임자 박수홍
+      </div>
+    </div>
+    <div class="flinks"><a href="privacy.html">개인정보 처리방침</a><a href="https://forms.gle/fqwyunwk7aRg7sBb9" target="_blank" rel="noopener">문의하기</a></div>
+    <div class="copy">© 2026 주식회사 디엠지그룹 (한빛에이전트). All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var slides=[].slice.call(document.querySelectorAll('.hero .slide'));
+  var dotsWrap=document.getElementById('dots');var i=0,timer;
+  slides.forEach(function(_,idx){var b=document.createElement('button');if(idx===0)b.className='on';
+    b.setAttribute('aria-label','슬라이드 '+(idx+1));
+    b.addEventListener('click',function(){go(idx);reset();});dotsWrap.appendChild(b);});
+  var dots=[].slice.call(dotsWrap.children);
+  function go(n){slides[i].classList.remove('active');dots[i].classList.remove('on');i=n;slides[i].classList.add('active');dots[i].classList.add('on');}
+  function next(){go((i+1)%slides.length);}
+  function reset(){clearInterval(timer);timer=setInterval(next,6000);}
+  reset();
+})();
+/* mobile menu */
+(function(){
+  var burger=document.querySelector('.burger');var mob=document.getElementById('mobnav');
+  if(!burger||!mob)return;
+  burger.addEventListener('click',function(){
+    var open=mob.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mob.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){mob.classList.remove('open');burger.setAttribute('aria-expanded','false');});
+  });
+})();
+/* smooth scroll for in-page anchors */
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+  a.addEventListener('click',function(e){var id=a.getAttribute('href');
+    if(id.length>1){var el=document.querySelector(id);if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth'});}}});
+});
+</script>
+</body>
+</html>
